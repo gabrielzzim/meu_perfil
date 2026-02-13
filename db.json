@@ -1,17 +1,17 @@
-"meu_perfil": {
-    "nome": "gabriel"
-    "idade": 17,
+{
 
-    "endereco":{
+"meu_perfil": {
+    "nome": "gabriel",
+    "idade": 17
+},
+    "endereco": {
         "rua": "estrada do cerne km 37",
         "bairro": "boa vista",
-        "cep":83606482
+        "cep": 83648000
+    },
+    "escolaridade": {
+        "escola": "otalipio pereira de andrade",
+        "curso": "tecnico em desenvolvimento de sistemas",
+        "conclusao": "2026"
     }
-
-    "escolaridade":{
-    "escola": "otalipio pereira de andrade",
-    "curso": "tecnico em desenvolvimento de sistemas",
-    "conclusao": "2026"
-    }
-
 }
